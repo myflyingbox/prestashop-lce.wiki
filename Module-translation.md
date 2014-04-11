@@ -1,0 +1,3 @@
+Prestashop seems to be kind of bugged when it comes to module translations... When accessing the translation page directly from the module's settings page, it does not find the existing translations. When access the translation page from the Localisation menu, it does not save the file containing translations in the module directory, but instead in themes/default/modules/etc.
+
+This is quite annoying. So when adding/changing translations for the module, you must remember to copy the file from the themes folder to the module's translations folder.
